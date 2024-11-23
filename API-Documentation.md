@@ -1,5 +1,3 @@
-# Articles API Documentation
-
 This document provides comprehensive details about the **Articles API** endpoints. It outlines their purpose, structure, and expected behavior, while also identifying areas for future enhancements.
 
 ---
